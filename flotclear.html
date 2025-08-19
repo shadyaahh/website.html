@@ -1,0 +1,80 @@
+<!DOCTYPE htm>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Float and Clear</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .box {
+            border: 2px solid #333;
+            padding: 15px;
+            margin: 20px;
+            background-color: #f2f2f2;
+
+
+        }
+
+        .float-box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .left-float {
+            float: left;
+            margin-right: 15px;
+        }
+
+        .right-float {
+            float: right;
+            margin-left: 15px;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        .clear{
+            clear: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container text-center">
+        <h3 class="my-4">CSS FLOAT and CLEAR</h3>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="box clearfix">
+                    <div class="float-box">Non floating</div>
+                    <p>
+                        Se de amet nulla nulla aut tempor se magna nostrud non expetendis culpa cernantur deserunt,
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="box clearfix">
+                    <div class="float-box left-float">Left floating</div>
+                    <p>
+                        Se de amet nulla nulla aut tempor se magna nostrud non expetendis culpa cernantur deserunt,
+                        legam ut nescius
+                        ab veniam. Cernantur ab culpa de labore domesticarum probant dolor excepteur aut commodo noster
+                        labore an
+                        fugiat se senserit ad culpa pariatur.
+                    </p>
+                    <p class="clear">Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum nihil sunt eos magni, voluptatem unde? Facilis, fugiat expedita in harum beatae, perspiciatis vitae voluptatibus a aperiam est earum ducimus laboriosam?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html> 
